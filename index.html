@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Nguyễn Nhất Trung Hậu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-color: #1e3a8a;
+            --secondary-color: #2563eb;
+            --text-dark: #1f2937;
+            --text-light: #4b5563;
+            --bg-body: #f3f4f6;
+            --bg-card: #ffffff;
+            --border-radius: 12px;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-dark);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .cv-container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            border-radius: var(--border-radius);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+        }
+
+        /* Header Section */
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.4rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin-bottom: 10px;
+        }
+
+        header .target-title {
+            font-size: 1.15rem;
+            font-weight: 400;
+            opacity: 0.95;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Main Content Grid */
+        .cv-content {
+            padding: 40px;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 35px;
+        }
+
+        /* Info Section */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            background: #f8fafc;
+            padding: 25px;
+            border-radius: var(--border-radius);
+            border-left: 5px solid var(--secondary-color);
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .info-item i {
+            color: var(--secondary-color);
+            font-size: 1.1rem;
+            width: 20px;
+            text-align: center;
+        }
+
+        .info-item span {
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        .info-item strong {
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        /* Section Styling */
+        section {
+            position: relative;
+        }
+
+        section h2 {
+            font-size: 1.35rem;
+            color: var(--primary-color);
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        section h2 i {
+            font-size: 1.15rem;
+        }
+
+        section p {
+            color: var(--text-light);
+            font-size: 1rem;
+            text-align: justify;
+        }
+
+        /* Education Card */
+        .edu-card {
+            background: #fff;
+            border: 1px solid #e5e7eb;
+            padding: 20px;
+            border-radius: var(--border-radius);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: var(--transition);
+        }
+
+        .edu-card:hover {
+            border-color: var(--secondary-color);
+            box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08);
+        }
+
+        .edu-info h3 {
+            font-size: 1.1rem;
+            color: var(--text-dark);
+            margin-bottom: 4px;
+        }
+
+        .edu-info p {
+            color: var(--secondary-color);
+            font-weight: 500;
+        }
+
+        .edu-time {
+            font-size: 0.9rem;
+            color: white;
+            background: var(--primary-color);
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-weight: 500;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+            
+            header {
+                padding: 30px 20px;
+            }
+
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            .cv-content {
+                padding: 25px 20px;
+                gap: 25px;
+            }
+
+            .edu-card {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 10px;
+            }
+
+            .edu-time {
+                align-self: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cv-container">
+        <header>
+            <h1>Nguyễn Nhất Trung Hậu</h1>
+            <div class="target-title">Vị trí ứng tuyển: Giáo viên Toán THPT hạng III</div>
+        </header>
+
+        <div class="cv-content">
+            
+            <div class="info-grid">
+                <div class="info-item">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    <span><strong>Ngày sinh:</strong> 21/07/2002</span>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <span><strong>SĐT:</strong> 0971738655</span>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span><strong>Email:</strong> nnth2107@gmail.com</span>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span><strong>Địa chỉ:</strong> Đồng Tháp</span>
+                </div>
+            </div>
+
+            <section>
+                <h2><i class="fa-solid fa-bullseye"></i> Mục tiêu nghề nghiệp</h2>
+                <p>Phấn đấu trở thành giáo viên Toán THPT có chuyên môn vững vàng, đổi mới phương pháp giảng dạy, phát triển nghề nghiệp lâu dài và đóng góp tích cực cho chất lượng giáo dục.</p>
+            </section>
+
+            <section>
+                <h2><i class="fa-solid fa-graduation-cap"></i> Học vấn</h2>
+                <div class="edu-card">
+                    <div class="edu-info">
+                        <h3>Đại học Cần Thơ</h3>
+                        <p>Sư phạm Toán</p>
+                    </div>
+                    <div class="edu-time">2020-2024</div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+</body>
+</html>
